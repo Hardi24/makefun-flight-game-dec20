@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Isles Rescue — sunset flight game</title>
+<meta name="description" content="Fly a red bush plane over a volcanic archipelago at sunset: thread survey rings, drop supply pods to stranded crews, and grease a crosswind landing.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2b3a6e; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Ember Isles Rescue: a flight game. W and S for throttle, arrow keys or mouse to pitch and bank, Space drops a supply pod, F for flaps, C changes camera, P pauses, H shows help."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
